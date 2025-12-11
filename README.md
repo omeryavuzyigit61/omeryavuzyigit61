@@ -4,10 +4,10 @@ I'm Ömer from Turkey, and I do developing application on android. I really enjo
 
 Skills: Android Developer/ Kotlin / JAVA / Adobe Photoshop / Adobe Illustrator / Figma
 
-- 🔭 I’m currently working on [Coin Moino](https://play.google.com/store/apps/details?id=com.metoer.ceptedovizborsa) 
-- 🌱 I’m currently learning **Android Developer, Kotlin ,JAVA**
+- 🔭 I’m currently working on [Movie Library](https://play.google.com/store/apps/details?id=com.metoer.ceptedovizborsa) 
+- 🌱 I’m currently learning **Android Developer, Kotlin ,JAVA, Python**
 - 👨‍💻 This my web site. [https://www.megapps.com.tr/](https://www.megapps.com.tr/)
-- 💬 Ask me about Android Development, Kotlin, JAVA 
+- 💬 Ask me about Mobile Development, Kotlin, JAVA, React Native 
 - 📫 How to reach me: yavuzyigitomer52@gmail.com 
 
 
