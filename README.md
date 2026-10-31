@@ -2,7 +2,7 @@
 #### I am FullStack Developer
 I'm Ömer from Turkey, and I do developing application on android. I really enjoy learning language. I am currently using the Kotlin language.
 
-Skills: Android Developer/ Kotlin / JAVA / Adobe Photoshop / Adobe Illustrator / Figma
+Skills: FullStack Developer/ Kotlin(KMP) / Python / JAVA / Adobe Photoshop / Adobe Illustrator / Figma
 
 - 🔭 I’m currently working on [PandaStore](https://play.google.com/store/apps/details?id=com.metoer.ceptedovizborsa) 
 - 🌱 I’m currently learning **Android Developer, Kotlin ,JAVA, Python**
