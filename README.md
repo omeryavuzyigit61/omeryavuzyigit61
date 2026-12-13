@@ -6,7 +6,7 @@ Skills: FullStack Developer/ Kotlin(KMP) / Python / JAVA / Adobe Photoshop / Ado
 
 - 🔭 I’m currently working on [PandaStore](https://play.google.com/store/apps/details?id=com.metoer.ceptedovizborsa) 
 - 🌱 I’m currently learning **Android Developer, Kotlin ,JAVA, Python**
-- 👨‍💻 This my web site. [https://www.megapps.com.tr/](https://www.megapps.com.tr/)
+- 👨‍💻 This my web site. [https://www.megapps.com.tr/]([https://www.megapps.com.tr/](https://pandafy.app/tr))
 - 💬 Ask me about Mobile Development, Kotlin, JAVA, React Native 
 - 📫 How to reach me: yavuzyigitomer52@gmail.com 
 
